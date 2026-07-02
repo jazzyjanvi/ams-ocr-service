@@ -1,0 +1,39 @@
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+
+# Virtual Environment
+venv/
+.venv/
+env/
+
+# VS Code
+.vscode/
+
+# Python cache
+.pytest_cache/
+
+# OCR model cache
+.EasyOCR/
+
+# Uploaded files
+uploads/
+
+# Environment variables
+.env
+
+# Operating System
+Thumbs.db
+.DS_Store
+
+# Logs
+*.log
+
+# Build files
+dist/
+build/
+
+# Coverage
+.coverage
+htmlcov/
